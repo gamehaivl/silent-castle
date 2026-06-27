@@ -1,0 +1,10 @@
+has_html: True
+has_body: True
+no_wpadminbar_id: True
+no_admin_ajax: True
+no_wp_admin: True
+no_wpdiscuz: True
+no_relative_wp_assets: True
+preload_as_ok: True
+has_fix_css: True
+has_fix_js: True
